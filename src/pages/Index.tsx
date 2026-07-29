@@ -16,8 +16,8 @@ export function Index() {
       {isLoading && <LoadingScreen onComplete={() => setIsLoading(false)} />}
       <main>
         <Hero />
-        <SelectedWorks />
         <About />
+        <SelectedWorks />
         <Journal />
         <Explorations />
         <Stats />
